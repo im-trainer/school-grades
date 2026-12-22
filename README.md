@@ -34,7 +34,7 @@ Pentru elevii din România, de la clasa I la a XII-a, și pentru părinții care
 | 📥 **Import** | Încarci notele dintr-un fișier, de exemplu pe alt dispozitiv |
 | 👤 **Cont Google** | Intri cu Google și notele tale sunt salvate în siguranță, pe orice dispozitiv |
 | 🗓️ **Istoric pe ani** | Vezi notele din anii trecuți și începi anul școlar nou cu un clic |
-| 👨‍👩‍👧 **Pentru părinți** | Părintele vede notele copilului, după ce copilul acceptă invitația |
+| 👨‍👩‍👧 **Familie** | Ca la Google Family: mai mulți părinți și copii. Părinții văd notele copiilor din familie, după ce fiecare copil acceptă invitația |
 | 📱 **Meniu pe telefon** | Pe telefon, acțiunile principale sunt într-o bară jos, ca în aplicațiile mobile |
 
 ---
@@ -83,16 +83,18 @@ Contul e **opțional**. Îl creezi apăsând **Intră cu Google** (pe telefon: b
 - În **Profil** îți schimbi numele și clasa.
 - În **Istoric** vezi toți anii școlari, cu media generală pentru fiecare. Notele din anii trecuți se pot doar vedea, nu modifica.
 - La începutul unui an nou apeși **Începe an școlar nou**. Clasa crește cu unu și poți adăuga direct materiile noii clase.
-- Când un părinte te invită, vezi invitația în aplicație și alegi **Acceptă** sau **Refuză**. Poți opri oricând accesul unui părinte, din **Profil**.
+- Când un părinte te invită în familia lui, vezi invitația în aplicație și alegi **Acceptă** sau **Refuză**. Dacă accepți, toți părinții din familie îți pot vedea notele, dar nu le pot modifica. Frații nu îți văd notele.
+- În **Profil** vezi cine e în familie și poți **ieși din familie** oricând.
 
-### Părinte
+### Părinte și familia
 
 1. Intră cu contul tău Google și alege **Sunt părinte / tutore**.
-2. Scrie adresa de email Google a copilului și apasă **Invită**. Poți să-i trimiți și un email cu instrucțiuni.
-3. Copilul intră în aplicație cu acel cont și acceptă invitația.
-4. De acum vezi notele copilului, din toți anii, actualizate pe loc. Nu le poți modifica: doar copilul își trece notele.
+2. Apasă **Creează** ca să faci familia (de exemplu „Familia Pop”). Dacă celălalt părinte a creat-o deja, cere-i o invitație.
+3. La **Invită în familie** alegi **Copil** sau **Părinte / tutore**, scrii adresa de email Google și apeși **Invită**. Poți să-i trimiți și un email cu instrucțiuni.
+4. Persoana invitată intră în aplicație cu acel cont și acceptă invitația.
+5. De acum, toți părinții din familie văd notele copiilor, din toți anii, actualizate pe loc. Nu le pot modifica: doar copilul își trece notele.
 
-Poți urmări mai mulți copii.
+Fiecare cont poate fi într-o singură familie. Cine a creat familia o poate redenumi, poate scoate membri sau o poate desființa.
 
 ---
 
@@ -124,4 +126,4 @@ Matematică,7,5,8
 - pe alt telefon, pe alt calculator sau în alt browser nu le vei vedea automat. Folosește **Export** și apoi **Import**;
 - dacă ștergi datele browserului, se șterg și notele. Fă din când în când un **Export** ca rezervă.
 
-**Cu cont Google**, notele se salvează în cloud și le vezi pe orice dispozitiv pe care intri cu același cont. Notele tale le vezi doar tu și părinții cărora le-ai acceptat invitația. Nimeni altcineva nu are acces la ele.
+**Cu cont Google**, notele se salvează în cloud și le vezi pe orice dispozitiv pe care intri cu același cont. Notele tale le vezi doar tu și părinții din familia în care ai acceptat să intri. Nimeni altcineva nu are acces la ele.
