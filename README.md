@@ -13,7 +13,8 @@ Pentru elevii din România, de la clasa I la a XII-a, și pentru părinții care
 - Note de la **1 la 10**, ca la școală
 - **Materiile clasei tale** se adaugă dintr-un clic, după programa națională
 - Media fiecărei materii e **rotunjită** exact ca în catalog
-- **Fără cont și fără parolă.** Notele rămân doar pe telefonul sau calculatorul tău.
+- **Merge și fără cont.** Notele rămân atunci doar pe telefonul sau calculatorul tău.
+- **Cu un cont Google (opțional)** îți vezi notele pe orice dispozitiv, păstrezi istoricul pe toți anii școlari, iar părinții îți pot vedea notele, dacă tu accepți.
 
 ---
 
@@ -31,22 +32,34 @@ Pentru elevii din România, de la clasa I la a XII-a, și pentru părinții care
 | 💾 **Salvare automată** | Notele rămân salvate și după ce închizi pagina |
 | 📤 **Export** | Descarci notele într-un fișier pe care îl poți deschide în Excel |
 | 📥 **Import** | Încarci notele dintr-un fișier, de exemplu pe alt dispozitiv |
+| 👤 **Cont Google** | Intri cu Google și notele tale sunt salvate în siguranță, pe orice dispozitiv |
+| 🗓️ **Istoric pe ani** | Vezi notele din anii trecuți și începi anul școlar nou cu un clic |
+| 👨‍👩‍👧 **Pentru părinți** | Părintele vede notele copilului, după ce copilul acceptă invitația |
+| 📱 **Meniu pe telefon** | Pe telefon, acțiunile principale sunt într-o bară jos, ca în aplicațiile mobile |
 
 ---
 
 ## Cum arată
 
 ### Toate materiile și notele
-![Dashboard](.docs/screenshot-dashboard.png)
+![Dashboard](.docs/screenshots/screenshot-dashboard.png)
 
 ### Vedere compactă
-![Carduri restrânse](.docs/screenshot-collapsed.png)
+![Carduri restrânse](.docs/screenshots/screenshot-collapsed.png)
 
 ### Simulare notă
-![Simulare notă](.docs/screenshot-smarthint.png)
+![Simulare notă](.docs/screenshots/screenshot-smarthint.png)
 
 ### Alegerea clasei
-![Alegerea clasei](.docs/screenshot-class-picker.png)
+![Alegerea clasei](.docs/screenshots/screenshot-class-picker.png)
+
+### Pe telefon
+![Pe telefon](.docs/screenshots/screenshot-mobile.png)
+
+### Cu cont: notele, istoricul pe ani și pagina părintelui
+| Elev | Istoric | Părinte |
+|---|---|---|
+| ![Elev](.docs/screenshots/screenshot-account-student.png) | ![Istoric](.docs/screenshots/screenshot-account-history.png) | ![Părinte](.docs/screenshots/screenshot-account-parent.png) |
 
 ---
 
@@ -57,6 +70,29 @@ Pentru elevii din România, de la clasa I la a XII-a, și pentru părinții care
 3. Trece notele la fiecare materie.
 4. Urmărește cum se schimbă media generală.
 5. Pornește **Simularea** ca să vezi ce notă îți trebuie la materiile mai grele.
+
+---
+
+## Cont Google pentru elevi și părinți
+
+Contul e **opțional**. Îl creezi apăsând **Intră cu Google** (pe telefon: butonul **Cont** din bara de jos). La prima intrare alegi dacă ești **elev** sau **părinte**.
+
+### Elev
+
+- Dacă aveai deja note pe acel dispozitiv, aplicația te întreabă dacă vrei să le muți în cont.
+- În **Profil** îți schimbi numele și clasa.
+- În **Istoric** vezi toți anii școlari, cu media generală pentru fiecare. Notele din anii trecuți se pot doar vedea, nu modifica.
+- La începutul unui an nou apeși **Începe an școlar nou**. Clasa crește cu unu și poți adăuga direct materiile noii clase.
+- Când un părinte te invită, vezi invitația în aplicație și alegi **Acceptă** sau **Refuză**. Poți opri oricând accesul unui părinte, din **Profil**.
+
+### Părinte
+
+1. Intră cu contul tău Google și alege **Sunt părinte / tutore**.
+2. Scrie adresa de email Google a copilului și apasă **Invită**. Poți să-i trimiți și un email cu instrucțiuni.
+3. Copilul intră în aplicație cu acel cont și acceptă invitația.
+4. De acum vezi notele copilului, din toți anii, actualizate pe loc. Nu le poți modifica: doar copilul își trece notele.
+
+Poți urmări mai mulți copii.
 
 ---
 
@@ -84,6 +120,8 @@ Matematică,7,5,8
 
 ## Datele tale
 
-Notele se salvează **doar în browserul tău**. Nu se trimit nicăieri și nu le vede nimeni altcineva. Asta înseamnă și că:
+**Fără cont**, notele se salvează **doar în browserul tău**. Nu se trimit nicăieri și nu le vede nimeni altcineva. Asta înseamnă și că:
 - pe alt telefon, pe alt calculator sau în alt browser nu le vei vedea automat. Folosește **Export** și apoi **Import**;
 - dacă ștergi datele browserului, se șterg și notele. Fă din când în când un **Export** ca rezervă.
+
+**Cu cont Google**, notele se salvează în cloud și le vezi pe orice dispozitiv pe care intri cu același cont. Notele tale le vezi doar tu și părinții cărora le-ai acceptat invitația. Nimeni altcineva nu are acces la ele.
