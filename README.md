@@ -1,79 +1,89 @@
 # Notele Mele 📚
 
-**Aplicație web pentru gestionarea notelor școlare** — urmărește materiile, calculează mediile și primește sugestii pentru îmbunătățirea performanței.
+**Notele tale școlare, într-un singur loc.** Adaugi materiile și notele, vezi imediat media la fiecare materie și media generală și afli ce notă îți trebuie ca să-ți crești media.
 
-🔗 **[Deschide aplicația live](https://im-trainer.github.io/school-grades/)**
-
----
-
-## De ce există această aplicație?
-
-Urmărirea notelor în mai multe caiete, carnete sau fișiere Excel este obositoare și ușor de pierdut. **Notele Mele** rezolvă asta simplu: totul într-o singură pagină web, salvat automat în browser, fără cont și fără server.
-
-Aplicația e gândită special pentru elevii din România:
-- Folosește sistemul de notare **1–10**
-- Vine cu **materii preîncărcate** pentru fiecare clasă (1–12), bazate pe programa națională
-- Media fiecărei materii e calculată și **rotunjită** exact cum o face școala
-- Funcția **Simulare notă** arată ce medie ai obține dacă ai lua o notă în plus — util pentru a te motiva la materiile slabe
+🔗 **[Deschide aplicația](https://im-trainer.github.io/school-grades/)**
 
 ---
 
-## Funcționalități principale
+## Pentru cine e?
 
-| Funcție | Descriere |
+Pentru elevii din România, de la clasa I la a XII-a, și pentru părinții care vor să țină evidența notelor fără caiete, carnete sau tabele Excel.
+
+- Note de la **1 la 10**, ca la școală
+- **Materiile clasei tale** se adaugă dintr-un clic, după programa națională
+- Media fiecărei materii e **rotunjită** exact ca în catalog
+- **Fără cont și fără parolă.** Notele rămân doar pe telefonul sau calculatorul tău.
+
+---
+
+## Ce poți face
+
+| | |
 |---|---|
-| ➕ Adaugă / editează / șterge materii și note | Gestionare completă |
-| 📊 Medie automată rotunjită | Per materie și medie generală cu 2 zecimale |
-| 🎯 Simulare notă (Smart Hints) | Slider 1–10 pe fiecare materie |
-| 📂 Materii implicite pe clasă | Clase 1–12, programa națională RO |
-| 🔽 Colapsare / expandare carduri | Vizualizare compactă sau detaliată |
-| 🔃 Sortare materii | Alfabetic / Medie / Nr. note, crescător/descrescător |
-| 💾 Salvare automată | localStorage — date păstrate la refresh |
-| 📤 Export CSV | Compatible Excel (UTF-8 BOM) |
-| 📥 Import CSV | Înlocuire date din fișier CSV |
+| ➕ **Materii și note** | Adaugi, modifici sau ștergi materii și note. La fiecare materie poți trece și numele profesorului. |
+| 📊 **Medii calculate automat** | Media rotunjită la fiecare materie și media generală, cu 2 zecimale |
+| ↑ **Cât îți trebuie?** | Săgeata de lângă medie arată cât de ușor îți poți crește media: verde (ușor), portocaliu (efort mediu), roșu (efort mai mare) |
+| 🎯 **Simulare notă** | Alegi note pe care crezi că le vei lua și vezi pe loc cum s-ar schimba media |
+| 📂 **Materii implicite** | Alegi clasa (1–12), iar materiile se adaugă singure |
+| 🔽 **Vedere compactă** | Restrângi cardurile ca să vezi doar materia și media |
+| 🔃 **Sortare** | După nume, după medie sau după numărul de note |
+| 💾 **Salvare automată** | Notele rămân salvate și după ce închizi pagina |
+| 📤 **Export** | Descarci notele într-un fișier pe care îl poți deschide în Excel |
+| 📥 **Import** | Încarci notele dintr-un fișier, de exemplu pe alt dispozitiv |
 
 ---
 
-## Capturi de ecran
+## Cum arată
 
-### Dashboard — vedere generală cu note
+### Toate materiile și notele
 ![Dashboard](.docs/screenshot-dashboard.png)
 
-### Vedere compactă — carduri colapsate
-![Carduri colapsate](.docs/screenshot-collapsed.png)
+### Vedere compactă
+![Carduri restrânse](.docs/screenshot-collapsed.png)
 
-### Simulare notă — Smart Hints
-![Smart Hints](.docs/screenshot-smarthint.png)
+### Simulare notă
+![Simulare notă](.docs/screenshot-smarthint.png)
 
-### Selectare clasă pentru materii implicite
-![Selector clasă](.docs/screenshot-class-picker.png)
+### Alegerea clasei
+![Alegerea clasei](.docs/screenshot-class-picker.png)
 
 ---
 
-## Utilizare rapidă
+## Primii pași
 
-1. Deschide [aplicația](https://im-trainer.github.io/school-grades/)
-2. Apasă **Materii implicite** și selectează clasa ta → materiile se adaugă automat
-3. Introdu notele pe fiecare materie
-4. Urmărește media generală în timp real
-5. Folosește **Simulare notă** pe materiile slabe pentru a vedea cât de mult contează o notă în plus
+1. Deschide [aplicația](https://im-trainer.github.io/school-grades/).
+2. Apasă **Materii implicite** și alege clasa ta. Materiile apar automat.
+3. Trece notele la fiecare materie.
+4. Urmărește cum se schimbă media generală.
+5. Pornește **Simularea** ca să vezi ce notă îți trebuie la materiile mai grele.
 
-### Import din CSV
+---
 
-Poți importa un fișier CSV cu formatul:
+## Exemple
+
+### Import dintr-un fișier
+
+Poți încărca notele dintr-un fișier `.csv`, pe care îl poți face în Excel sau Google Sheets. Pune pe fiecare rând o materie, urmată de note:
+
 ```
-Materie,Nota 1,Nota 2,...,Nota 10
-Română,8,7,9,6
+Materie,Nota 1,Nota 2,Nota 3
+Română,8,7,9
 Matematică,7,5,8
 ```
 
-Un fișier exemplu pentru clasa a 7-a este disponibil: [`exemplu-cl-7.csv`](exemplu-cl-7.csv)
+📄 Descarcă un exemplu gata făcut pentru clasa a VII-a: [`exemplu-cl-7.csv`](exemplu-cl-7.csv). Apoi, în aplicație, apasă **Import** și alege fișierul.
+
+### Cum se calculează media
+
+- La **Matematică** ai notele 7, 5 și 8. Media e 6,67, adică **7** după rotunjire.
+- Dacă ai 7 la Matematică, 9 la Română și 8 la Biologie, **media generală** e (7 + 9 + 8) / 3 = **8,00**.
+- Cu **Simularea** poți afla, de exemplu, că un 10 la Matematică ți-ar crește media la **8**.
 
 ---
 
-## Tehnologii
+## Datele tale
 
-- **React 19** + **Vite 8** — SPA fără backend
-- **CSS plain** — fără framework CSS, responsive mobile/desktop
-- **localStorage** — persistență locală, fără cont
-- **GitHub Pages** — servit din folderul `docs/` al repo-ului public `im-trainer/school-grades`; build-ul e publicat manual (`npm run deploy`)
+Notele se salvează **doar în browserul tău**. Nu se trimit nicăieri și nu le vede nimeni altcineva. Asta înseamnă și că:
+- pe alt telefon, pe alt calculator sau în alt browser nu le vei vedea automat. Folosește **Export** și apoi **Import**;
+- dacă ștergi datele browserului, se șterg și notele. Fă din când în când un **Export** ca rezervă.
