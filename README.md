@@ -30,7 +30,7 @@ Pentru elevii din România, de la clasa I la a XII-a, și pentru părinții care
 | 🔽 **Vedere compactă**         | Restrângi cardurile ca să vezi doar materia și media                                                                               |
 | 🔃 **Sortare**                 | După nume, după medie sau după numărul de note                                                                                     |
 | 💾 **Salvare automată**        | Notele rămân salvate și după ce închizi pagina                                                                                     |
-| 📤 **Export**                  | Descarci notele într-un fișier pe care îl poți deschide în Excel                                                                   |
+| 📤 **Export**                  | Descarci notele într-un fișier pe care îl poți deschide în Excel, inclusiv din anii trecuți                                        |
 | 📥 **Import**                  | Încarci notele dintr-un fișier, de exemplu pe alt dispozitiv                                                                       |
 | 👤 **Cont Google**             | Intri cu Google și notele tale sunt salvate în siguranță, pe orice dispozitiv                                                      |
 | 🗓️ **Istoric pe ani**          | Vezi notele din anii trecuți și începi anul școlar nou cu un clic                                                                  |
@@ -87,7 +87,7 @@ Contul e **opțional**. Îl creezi apăsând **Intră cu Google** (pe telefon: b
 
 - Dacă aveai deja note pe acel dispozitiv, aplicația te întreabă dacă vrei să le muți în cont.
 - În **Profil** îți schimbi numele și clasa.
-- În **Istoric** vezi toți anii școlari, cu media generală pentru fiecare. Notele din anii trecuți se pot doar vedea, nu modifica.
+- În **Istoric** vezi toți anii școlari, cu media generală pentru fiecare. Notele din anii trecuți se pot doar vedea și descărca (**Export CSV**), nu modifica.
 - La începutul unui an nou apeși **Începe an școlar nou**. Clasa crește cu unu și poți adăuga direct materiile noii clase.
 - Când un părinte te invită în familia lui, vezi invitația în aplicație și alegi **Acceptă** sau **Refuză**. Dacă accepți, toți părinții din familie îți pot vedea notele, dar nu le pot modifica. Frații nu îți văd notele.
 - În **Profil** vezi cine e în familie. Ca să **ieși din familie**, apeși pe numele tău.
@@ -100,7 +100,7 @@ Contul e **opțional**. Îl creezi apăsând **Intră cu Google** (pe telefon: b
 4. Persoana invitată intră în aplicație cu acel cont și acceptă invitația.
 5. De acum, toți părinții din familie văd notele copiilor, din toți anii, actualizate pe loc. Nu le pot modifica: doar copilul își trece notele.
 
-Când deschizi aplicația, vezi direct notele copilului la care te-ai uitat ultima dată. Avatarul fiecărui copil e în bara de jos (pe calculator, sus, lângă avatarul tău): o apăsare și notele lui glisează pe ecran, din partea în care e copilul în bară. Pe notele copilului poți porni **Simularea** și vezi aceleași sugestii ca el („Dacă ai lua nota 8…”). Simularea rămâne doar la tine și nu schimbă nimic la copil.
+Când deschizi aplicația, vezi direct notele copilului la care te-ai uitat ultima dată. Avatarul fiecărui copil e în bara de jos (pe calculator, sus, lângă avatarul tău): o apăsare și notele lui glisează pe ecran, din partea în care e copilul în bară. Pe notele copilului poți porni **Simularea** și vezi aceleași sugestii ca el („Dacă ai lua nota 8…”). Simularea rămâne doar la tine și nu schimbă nimic la copil. Sub note ai butonul **Export CSV**, cu care descarci notele copilului din anul afișat.
 
 Familia e chiar în **Profil**, cu media generală a fiecărui copil. Apasă pe orice membru sau invitație ca să vezi detaliile (la un copil: clasa și media generală) și opțiunile, de exemplu scoaterea din familie sau anularea invitației. Ca să ieși din familie, apeși pe numele tău.
 
