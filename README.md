@@ -89,14 +89,14 @@ Contul e **opțional**. Îl creezi apăsând **Intră cu Google** (pe telefon: b
 ### Părinte și familia
 
 1. Intră cu contul tău Google și alege **Sunt părinte / tutore**.
-2. Apasă pe avatarul tău (**Profil**), apoi pe **Creează familia** ca să faci familia (de exemplu „Familia Pop”). Dacă celălalt părinte a creat-o deja, cere-i o invitație.
-3. Din **Profil** (sau de sub lista familiei) apeși **Adaugă membru…**, alegi **Copil** sau **Părinte / tutore**, scrii adresa de email Google și apeși **Invită**. Poți să-i trimiți și un email cu instrucțiuni. Invitațiile trimise apar în listă până sunt acceptate.
+2. Apasă pe avatarul tău (**Profil**) și creează familia (de exemplu „Familia Pop”). Dacă celălalt părinte a creat-o deja, cere-i o invitație.
+3. În **Profil**, sub lista familiei, apeși **Adaugă membru…**, alegi **Copil** sau **Părinte / tutore**, scrii adresa de email Google și apeși **Invită**. Poți să-i trimiți și un email cu instrucțiuni. Invitațiile trimise apar în listă până sunt acceptate.
 4. Persoana invitată intră în aplicație cu acel cont și acceptă invitația.
 5. De acum, toți părinții din familie văd notele copiilor, din toți anii, actualizate pe loc. Nu le pot modifica: doar copilul își trece notele.
 
 Când deschizi aplicația, vezi direct notele copilului la care te-ai uitat ultima dată. Avatarul fiecărui copil e în bara de jos (pe calculator, sus, sub titlu): o apăsare și îi vezi notele. Pe notele copilului poți porni **Simularea** și vezi aceleași sugestii ca el („Dacă ai lua nota 8…”). Simularea rămâne doar la tine și nu schimbă nimic la copil.
 
-Familia e în **Profil** › **Familia**. Apasă pe orice membru sau invitație ca să vezi detaliile (la un copil: clasa și media generală) și opțiunile, de exemplu scoaterea din familie sau anularea invitației. Ca să ieși din familie, apeși pe numele tău.
+Familia e chiar în **Profil**, cu media generală a fiecărui copil. Apasă pe orice membru sau invitație ca să vezi detaliile (la un copil: clasa și media generală) și opțiunile, de exemplu scoaterea din familie sau anularea invitației. Ca să ieși din familie, apeși pe numele tău.
 
 Fiecare cont poate fi într-o singură familie. Cine a creat familia o poate redenumi, poate scoate membri sau o poate desființa.
 
