@@ -84,15 +84,17 @@ Contul e **opțional**. Îl creezi apăsând **Intră cu Google** (pe telefon: b
 - În **Istoric** vezi toți anii școlari, cu media generală pentru fiecare. Notele din anii trecuți se pot doar vedea, nu modifica.
 - La începutul unui an nou apeși **Începe an școlar nou**. Clasa crește cu unu și poți adăuga direct materiile noii clase.
 - Când un părinte te invită în familia lui, vezi invitația în aplicație și alegi **Acceptă** sau **Refuză**. Dacă accepți, toți părinții din familie îți pot vedea notele, dar nu le pot modifica. Frații nu îți văd notele.
-- În **Profil** vezi cine e în familie și poți **ieși din familie** oricând.
+- În **Profil** vezi cine e în familie. Ca să **ieși din familie**, apeși pe numele tău.
 
 ### Părinte și familia
 
 1. Intră cu contul tău Google și alege **Sunt părinte / tutore**.
 2. Apasă **Creează** ca să faci familia (de exemplu „Familia Pop”). Dacă celălalt părinte a creat-o deja, cere-i o invitație.
-3. La **Invită în familie** alegi **Copil** sau **Părinte / tutore**, scrii adresa de email Google și apeși **Invită**. Poți să-i trimiți și un email cu instrucțiuni.
+3. Sub lista familiei apeși **Adaugă membru…**, alegi **Copil** sau **Părinte / tutore**, scrii adresa de email Google și apeși **Invită**. Poți să-i trimiți și un email cu instrucțiuni. Invitațiile trimise apar în listă până sunt acceptate.
 4. Persoana invitată intră în aplicație cu acel cont și acceptă invitația.
 5. De acum, toți părinții din familie văd notele copiilor, din toți anii, actualizate pe loc. Nu le pot modifica: doar copilul își trece notele.
+
+Apasă pe un copil ca să-i vezi notele. Apasă pe orice membru sau invitație ca să vezi detaliile și opțiunile (de exemplu, scoaterea din familie sau anularea invitației). Ca să ieși din familie, apeși pe numele tău.
 
 Fiecare cont poate fi într-o singură familie. Cine a creat familia o poate redenumi, poate scoate membri sau o poate desființa.
 
