@@ -1,70 +1,138 @@
-<!DOCTYPE html>
+<!doctype html>
 <!-- Published at https://im-trainer.github.io/school-grades/ by `npm run deploy:redirect`.
      The app moved to Firebase Hosting. This page tells visitors, and its button takes along the grades
      saved in this browser (localStorage is per address), see src/utils/importFromOldSite.js. -->
 <html lang="ro">
-<head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <meta name="robots" content="noindex" />
-  <title>Notele Mele s-a mutat</title>
-  <link rel="canonical" href="https://trainer-school-grades.web.app/" />
-  <style>
-    body { font-family: system-ui, -apple-system, sans-serif; background: #f0eeff; color: #2d2b55; margin: 0; padding: 1.25rem; display: grid; place-items: center; min-height: 100vh; box-sizing: border-box; }
-    main { background: #fff; border-radius: 16px; box-shadow: 0 4px 20px rgba(108,99,255,.12); padding: 1.5rem; max-width: 30rem; }
-    h1 { font-size: 1.4rem; margin: 0 0 .75rem; }
-    .addr { font-weight: 700; color: #6c63ff; word-break: break-all; }
-    .btn { display: block; text-align: center; background: #6c63ff; color: #fff; text-decoration: none; font-weight: 600; padding: .85rem 1rem; border-radius: 10px; margin: 1.25rem 0; }
-    h2 { font-size: 1rem; margin: 1.25rem 0 .4rem; }
-    p, li { line-height: 1.45; }
-    ul { padding-left: 1.2rem; margin: .3rem 0; }
-    #grades { background: #eafaf1; border-radius: 10px; padding: .6rem .8rem; }
-  </style>
-</head>
-<body>
-  <main>
-    <h1>📚 Notele Mele are o adresă nouă</h1>
-    <p>De acum aplicația e la <span class="addr">trainer-school-grades.web.app</span>. Login-ul cu Google merge acolo și pe iPhone.</p>
-    <p id="grades" hidden></p>
-    <a id="go" class="btn" href="https://trainer-school-grades.web.app/">Deschide noua adresă</a>
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="robots" content="noindex" />
+    <title>Notele Mele s-a mutat</title>
+    <link rel="canonical" href="https://trainer-school-grades.web.app/" />
+    <style>
+      body {
+        font-family:
+          system-ui,
+          -apple-system,
+          sans-serif;
+        background: #f0eeff;
+        color: #2d2b55;
+        margin: 0;
+        padding: 1.25rem;
+        display: grid;
+        place-items: center;
+        min-height: 100vh;
+        box-sizing: border-box;
+      }
+      main {
+        background: #fff;
+        border-radius: 16px;
+        box-shadow: 0 4px 20px rgba(108, 99, 255, 0.12);
+        padding: 1.5rem;
+        max-width: 30rem;
+      }
+      h1 {
+        font-size: 1.4rem;
+        margin: 0 0 0.75rem;
+      }
+      .addr {
+        font-weight: 700;
+        color: #6c63ff;
+        word-break: break-all;
+      }
+      .btn {
+        display: block;
+        text-align: center;
+        background: #6c63ff;
+        color: #fff;
+        text-decoration: none;
+        font-weight: 600;
+        padding: 0.85rem 1rem;
+        border-radius: 10px;
+        margin: 1.25rem 0;
+      }
+      h2 {
+        font-size: 1rem;
+        margin: 1.25rem 0 0.4rem;
+      }
+      p,
+      li {
+        line-height: 1.45;
+      }
+      ul {
+        padding-left: 1.2rem;
+        margin: 0.3rem 0;
+      }
+      #grades {
+        background: #eafaf1;
+        border-radius: 10px;
+        padding: 0.6rem 0.8rem;
+      }
+    </style>
+  </head>
+  <body>
+    <main>
+      <h1>📚 Notele Mele are o adresă nouă</h1>
+      <p>
+        De acum aplicația e la <span class="addr">trainer-school-grades.web.app</span>. Login-ul cu Google merge acolo
+        și pe iPhone.
+      </p>
+      <p id="grades" hidden></p>
+      <a id="go" class="btn" href="https://trainer-school-grades.web.app/">Deschide noua adresă</a>
 
-    <h2>Ai contul Google?</h2>
-    <p>Intră din nou cu Google pe noua adresă. Notele, istoricul și familia sunt în cont, nu se pierde nimic.</p>
+      <h2>Ai contul Google?</h2>
+      <p>Intră din nou cu Google pe noua adresă. Notele, istoricul și familia sunt în cont, nu se pierde nimic.</p>
 
-    <h2>Ai aplicația pe ecran sau pe desktop?</h2>
-    <ul>
-      <li>Șterge scurtătura veche: ea deschide doar această pagină.</li>
-      <li>Deschide noua adresă și adaug-o din nou:
-        <ul>
-          <li>iPhone / iPad: Share › <b>Add to Home Screen</b></li>
-          <li>Android: meniul ⋮ › <b>Adaugă pe ecranul de pornire</b></li>
-          <li>Calculator (Chrome, Edge): iconița de instalare din bara de adresă</li>
-        </ul>
-      </li>
-    </ul>
-  </main>
-  <script>
-    (function () {
-      var target = 'https://trainer-school-grades.web.app/'
-      try {
-        var data = {}, n = 0, subjects = 0
-        for (var i = 0; i < localStorage.length; i++) {
-          var k = localStorage.key(i)
-          if (k.indexOf('school-grades-') === 0 && k !== 'school-grades-auth') { data[k] = localStorage.getItem(k); n++ }
+      <h2>Ai aplicația pe ecran sau pe desktop?</h2>
+      <ul>
+        <li>Șterge scurtătura veche: ea deschide doar această pagină.</li>
+        <li>
+          Deschide noua adresă și adaug-o din nou:
+          <ul>
+            <li>iPhone / iPad: Share › <b>Add to Home Screen</b></li>
+            <li>Android: meniul ⋮ › <b>Adaugă pe ecranul de pornire</b></li>
+            <li>Calculator (Chrome, Edge): iconița de instalare din bara de adresă</li>
+          </ul>
+        </li>
+      </ul>
+    </main>
+    <script>
+      (function () {
+        var target = "https://trainer-school-grades.web.app/";
+        try {
+          var data = {},
+            n = 0,
+            subjects = 0;
+          for (var i = 0; i < localStorage.length; i++) {
+            var k = localStorage.key(i);
+            if (k.indexOf("school-grades-") === 0 && k !== "school-grades-auth") {
+              data[k] = localStorage.getItem(k);
+              n++;
+            }
+          }
+          try {
+            subjects = (JSON.parse(data["school-grades-v1"] || "[]") || []).length;
+          } catch (e) {}
+          if (n) {
+            var bytes = new TextEncoder().encode(JSON.stringify(data)),
+              bin = "";
+            for (var j = 0; j < bytes.length; j++) bin += String.fromCharCode(bytes[j]);
+            document.getElementById("go").href =
+              target + "#import=" + btoa(bin).replace(/\+/g, "-").replace(/\//g, "_").replace(/=+$/, "");
+          }
+          if (subjects) {
+            var g = document.getElementById("grades");
+            g.textContent =
+              "✅ Pe acest dispozitiv ai " +
+              subjects +
+              (subjects === 1 ? " materie salvată" : " materii salvate") +
+              " fără cont. Vin automat cu tine când apeși butonul de mai jos.";
+            g.hidden = false;
+          }
+        } catch (e) {
+          /* storage unavailable: the plain link still works */
         }
-        try { subjects = (JSON.parse(data['school-grades-v1'] || '[]') || []).length } catch (e) {}
-        if (n) {
-          var bytes = new TextEncoder().encode(JSON.stringify(data)), bin = ''
-          for (var j = 0; j < bytes.length; j++) bin += String.fromCharCode(bytes[j])
-          document.getElementById('go').href = target + '#import=' + btoa(bin).replace(/\+/g, '-').replace(/\//g, '_').replace(/=+$/, '')
-        }
-        if (subjects) {
-          var g = document.getElementById('grades')
-          g.textContent = '✅ Pe acest dispozitiv ai ' + subjects + (subjects === 1 ? ' materie salvată' : ' materii salvate') + ' fără cont. Vin automat cu tine când apeși butonul de mai jos.'
-          g.hidden = false
-        }
-      } catch (e) { /* storage unavailable: the plain link still works */ }
-    })()
-  </script>
-</body>
+      })();
+    </script>
+  </body>
 </html>

@@ -20,45 +20,51 @@ Pentru elevii din România, de la clasa I la a XII-a, și pentru părinții care
 
 ## Ce poți face
 
-| | |
-|---|---|
-| ➕ **Materii și note** | Adaugi, modifici sau ștergi materii și note. La fiecare materie poți trece și numele profesorului. |
-| 📊 **Medii calculate automat** | Media rotunjită la fiecare materie și media generală, cu 2 zecimale |
-| ↑ **Cât îți trebuie?** | Săgeata de lângă medie arată cât de ușor îți poți crește media: verde (ușor), portocaliu (efort mediu), roșu (efort mai mare) |
-| 🎯 **Simulare notă** | Alegi note pe care crezi că le vei lua și vezi pe loc cum s-ar schimba media |
-| 📂 **Materii implicite** | Alegi clasa (1–12), iar materiile se adaugă singure |
-| 🔽 **Vedere compactă** | Restrângi cardurile ca să vezi doar materia și media |
-| 🔃 **Sortare** | După nume, după medie sau după numărul de note |
-| 💾 **Salvare automată** | Notele rămân salvate și după ce închizi pagina |
-| 📤 **Export** | Descarci notele într-un fișier pe care îl poți deschide în Excel |
-| 📥 **Import** | Încarci notele dintr-un fișier, de exemplu pe alt dispozitiv |
-| 👤 **Cont Google** | Intri cu Google și notele tale sunt salvate în siguranță, pe orice dispozitiv |
-| 🗓️ **Istoric pe ani** | Vezi notele din anii trecuți și începi anul școlar nou cu un clic |
-| 👨‍👩‍👧 **Familie** | Ca la Google Family: mai mulți părinți și copii. Părinții văd notele copiilor din familie, după ce fiecare copil acceptă invitația |
-| 📱 **Meniu pe telefon** | Pe telefon, acțiunile principale sunt într-o bară jos, ca în aplicațiile mobile |
+|                                |                                                                                                                                    |
+| ------------------------------ | ---------------------------------------------------------------------------------------------------------------------------------- |
+| ➕ **Materii și note**         | Adaugi, modifici sau ștergi materii și note. La fiecare materie poți trece și numele profesorului.                                 |
+| 📊 **Medii calculate automat** | Media rotunjită la fiecare materie și media generală, cu 2 zecimale                                                                |
+| ↑ **Cât îți trebuie?**         | Săgeata de lângă medie arată cât de ușor îți poți crește media: verde (ușor), portocaliu (efort mediu), roșu (efort mai mare)      |
+| 🎯 **Simulare notă**           | Alegi note pe care crezi că le vei lua și vezi pe loc cum s-ar schimba media                                                       |
+| 📂 **Materii implicite**       | Alegi clasa (1–12), iar materiile se adaugă singure                                                                                |
+| 🔽 **Vedere compactă**         | Restrângi cardurile ca să vezi doar materia și media                                                                               |
+| 🔃 **Sortare**                 | După nume, după medie sau după numărul de note                                                                                     |
+| 💾 **Salvare automată**        | Notele rămân salvate și după ce închizi pagina                                                                                     |
+| 📤 **Export**                  | Descarci notele într-un fișier pe care îl poți deschide în Excel                                                                   |
+| 📥 **Import**                  | Încarci notele dintr-un fișier, de exemplu pe alt dispozitiv                                                                       |
+| 👤 **Cont Google**             | Intri cu Google și notele tale sunt salvate în siguranță, pe orice dispozitiv                                                      |
+| 🗓️ **Istoric pe ani**          | Vezi notele din anii trecuți și începi anul școlar nou cu un clic                                                                  |
+| 👨‍👩‍👧 **Familie**                 | Ca la Google Family: mai mulți părinți și copii. Părinții văd notele copiilor din familie, după ce fiecare copil acceptă invitația |
+| 📱 **Meniu pe telefon**        | Pe telefon, acțiunile principale sunt într-o bară jos, ca în aplicațiile mobile                                                    |
 
 ---
 
 ## Cum arată
 
 ### Toate materiile și notele
+
 ![Dashboard](.docs/screenshots/screenshot-dashboard.png)
 
 ### Vedere compactă
+
 ![Carduri restrânse](.docs/screenshots/screenshot-collapsed.png)
 
 ### Simulare notă
+
 ![Simulare notă](.docs/screenshots/screenshot-smarthint.png)
 
 ### Alegerea clasei
+
 ![Alegerea clasei](.docs/screenshots/screenshot-class-picker.png)
 
 ### Pe telefon
+
 ![Pe telefon](.docs/screenshots/screenshot-mobile.png)
 
 ### Cu cont: notele, istoricul pe ani și pagina părintelui
-| Elev | Istoric | Părinte | Familia |
-|---|---|---|---|
+
+| Elev                                                      | Istoric                                                      | Părinte                                                     | Familia                                                     |
+| --------------------------------------------------------- | ------------------------------------------------------------ | ----------------------------------------------------------- | ----------------------------------------------------------- |
 | ![Elev](.docs/screenshots/screenshot-account-student.png) | ![Istoric](.docs/screenshots/screenshot-account-history.png) | ![Părinte](.docs/screenshots/screenshot-account-parent.png) | ![Familia](.docs/screenshots/screenshot-account-family.png) |
 
 ---
@@ -94,7 +100,7 @@ Contul e **opțional**. Îl creezi apăsând **Intră cu Google** (pe telefon: b
 4. Persoana invitată intră în aplicație cu acel cont și acceptă invitația.
 5. De acum, toți părinții din familie văd notele copiilor, din toți anii, actualizate pe loc. Nu le pot modifica: doar copilul își trece notele.
 
-Când deschizi aplicația, vezi direct notele copilului la care te-ai uitat ultima dată. Avatarul fiecărui copil e în bara de jos (pe calculator, sus, lângă avatarul tău): o apăsare și îi vezi notele. Pe notele copilului poți porni **Simularea** și vezi aceleași sugestii ca el („Dacă ai lua nota 8…”). Simularea rămâne doar la tine și nu schimbă nimic la copil.
+Când deschizi aplicația, vezi direct notele copilului la care te-ai uitat ultima dată. Avatarul fiecărui copil e în bara de jos (pe calculator, sus, lângă avatarul tău): o apăsare și notele lui glisează pe ecran, din partea în care e copilul în bară. Pe notele copilului poți porni **Simularea** și vezi aceleași sugestii ca el („Dacă ai lua nota 8…”). Simularea rămâne doar la tine și nu schimbă nimic la copil.
 
 Familia e chiar în **Profil**, cu media generală a fiecărui copil. Apasă pe orice membru sau invitație ca să vezi detaliile (la un copil: clasa și media generală) și opțiunile, de exemplu scoaterea din familie sau anularea invitației. Ca să ieși din familie, apeși pe numele tău.
 
@@ -127,6 +133,7 @@ Matematică,7,5,8
 ## Datele tale
 
 **Fără cont**, notele se salvează **doar în browserul tău**. Nu se trimit nicăieri și nu le vede nimeni altcineva. Asta înseamnă și că:
+
 - pe alt telefon, pe alt calculator sau în alt browser nu le vei vedea automat. Folosește **Export** și apoi **Import**;
 - dacă ștergi datele browserului, se șterg și notele. Fă din când în când un **Export** ca rezervă.
 
