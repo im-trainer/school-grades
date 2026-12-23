@@ -2,7 +2,7 @@
 
 **Notele tale școlare, într-un singur loc.** Adaugi materiile și notele, vezi imediat media la fiecare materie și media generală și afli ce notă îți trebuie ca să-ți crești media.
 
-🔗 **[Deschide aplicația](https://im-trainer.github.io/school-grades/)**
+🔗 **[Deschide aplicația](https://trainer-school-grades.web.app/)**
 
 ---
 
@@ -65,7 +65,7 @@ Pentru elevii din România, de la clasa I la a XII-a, și pentru părinții care
 
 ## Primii pași
 
-1. Deschide [aplicația](https://im-trainer.github.io/school-grades/).
+1. Deschide [aplicația](https://trainer-school-grades.web.app/).
 2. Apasă **Materii implicite** și alege clasa ta. Materiile apar automat.
 3. Trece notele la fiecare materie.
 4. Urmărește cum se schimbă media generală.
